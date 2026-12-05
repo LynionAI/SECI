@@ -28,12 +28,32 @@ python benchmarks/identity-direction/score_pairs.py benchmarks/identity-directio
 
 The spatial control gives 0/24 source clips at rank one with matched recordings under each retrieval rule. The corresponding visual cosine changes by +0.00124 and −0.00914 when moving from exchanged to matched recordings. The graph, actor-direction and visual metrics each measure a different outcome.
 
+The two human blind evaluations can be replayed independently of model fitting. Download the [SECI annotation snapshot](https://huggingface.co/datasets/LYNION28/SECI/tree/0a3c185a624d1b638a87cf975437b38b4cb28138) to `data/seci`, then run the scorer below. It keeps affect and relation choices separate, retains indistinguishable judgments and distinguishes source-verified gaze from conditions where both assessors also verified the donor.
+
+```sh
+python data/seci/human/blind/score_human.py
+```
+
 ## Prepare the neural inputs
 
 Install the appropriate CUDA-enabled build of PyTorch for the training machine, then install the package. Download the SECI alignment and graph files to `data/seci/`. The public [dataset card](https://huggingface.co/datasets/LYNION28/SECI) describes the releases. Keep the preprocessed CineBrain archives in their upstream `sub-*/EEG_preprocessed_data.tar` and `sub-*/fMRI_preprocessed_data.tar` layout.
 
+The following downloads only the files needed for cache construction and model evaluation from the paper data snapshot. To replay the human blind evaluation, also download the entire `human/blind` folder at the same revision.
+
 ```sh
-python -m pip install -e .
+python -m pip install -e . huggingface_hub
+```
+
+```python
+from huggingface_hub import hf_hub_download
+
+for filename in ("observations.csv", "graphs/original.jsonl", "graphs/revised.jsonl"):
+    hf_hub_download("LYNION28/SECI", filename=filename, repo_type="dataset",
+                    revision="0a3c185a624d1b638a87cf975437b38b4cb28138",
+                    local_dir="data/seci")
+```
+
+```sh
 python scripts/prepare_features.py --observations data/seci/observations.csv \
     --cinebrain /path/to/CineBrain --output cache/temporal
 ```
