@@ -1,0 +1,724 @@
+[
+  {
+    "clip_id": "002636",
+    "bin": 5,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0003",
+    "pair_id": 8,
+    "exchange": "002662",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 17,
+    "accepted_positive": [
+      "003949"
+    ],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002639",
+    "bin": 1,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 6,
+    "exchange": "002657",
+    "screen": [
+      "B",
+      "B"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": false,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 0,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002652",
+    "bin": 5,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 5,
+    "exchange": "002667",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": false,
+    "occluded": true,
+    "presentations": 16,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002654",
+    "bin": 2,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 7,
+    "exchange": "002671",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002657",
+    "bin": 5,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 6,
+    "exchange": "002639",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002662",
+    "bin": 2,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0003",
+    "pair_id": 8,
+    "exchange": "002636",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002667",
+    "bin": 3,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 5,
+    "exchange": "002652",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "002671",
+    "bin": 2,
+    "direction": "RL",
+    "episode": "7-10",
+    "subject_id": "sub-0004",
+    "pair_id": 7,
+    "exchange": "002654",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": false,
+    "occluded": true,
+    "presentations": 16,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005233",
+    "bin": 4,
+    "direction": "RL",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 9,
+    "exchange": "005329",
+    "screen": [
+      "B",
+      "B"
+    ],
+    "reread": [
+      "B",
+      "LR"
+    ],
+    "screen_single": false,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 0,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005247",
+    "bin": 1,
+    "direction": "LR",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 12,
+    "exchange": "005331",
+    "screen": [
+      "LR",
+      "LR"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 12,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005257",
+    "bin": 2,
+    "direction": "LR",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 10,
+    "exchange": "005358",
+    "screen": [
+      "LR",
+      "LR"
+    ],
+    "reread": [
+      "LR",
+      "LR"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 20,
+    "accepted_positive": [
+      "000102",
+      "000109",
+      "003609",
+      "003612"
+    ],
+    "accepted_reverse": [
+      "001209",
+      "001210",
+      "001225"
+    ],
+    "selected": {
+      "positive": "003612",
+      "reverse": "001225",
+      "positive_episode": "9-4",
+      "reverse_episode": "7-5",
+      "interval_gap": null,
+      "appearance_distance": 0.12279775061824294
+    }
+  },
+  {
+    "clip_id": "005324",
+    "bin": 4,
+    "direction": "LR",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 11,
+    "exchange": "005363",
+    "screen": [
+      "LR",
+      "LR"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005329",
+    "bin": 4,
+    "direction": "RL",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 9,
+    "exchange": "005233",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005331",
+    "bin": 5,
+    "direction": "LR",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 12,
+    "exchange": "005247",
+    "screen": [
+      "LR",
+      "LR"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 8,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005358",
+    "bin": 5,
+    "direction": "LR",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 10,
+    "exchange": "005257",
+    "screen": [
+      "LR",
+      "LR"
+    ],
+    "reread": [
+      "LR",
+      "LR"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 36,
+    "accepted_positive": [
+      "002890",
+      "002901",
+      "004533",
+      "005625",
+      "005802",
+      "005807"
+    ],
+    "accepted_reverse": [
+      "002879",
+      "002881",
+      "002888",
+      "003110"
+    ],
+    "selected": {
+      "positive": "002890",
+      "reverse": "002888",
+      "positive_episode": "9-1",
+      "reverse_episode": "9-1",
+      "interval_gap": 2,
+      "appearance_distance": 0.11238542079509894
+    }
+  },
+  {
+    "clip_id": "005363",
+    "bin": 3,
+    "direction": "RL",
+    "episode": "9-10",
+    "subject_id": "sub-0001",
+    "pair_id": 11,
+    "exchange": "005324",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 20,
+    "accepted_positive": [
+      "000102",
+      "000108",
+      "001731",
+      "003609"
+    ],
+    "accepted_reverse": [
+      "001210",
+      "001225",
+      "003606",
+      "003619"
+    ],
+    "selected": {
+      "positive": "003609",
+      "reverse": "003606",
+      "positive_episode": "9-4",
+      "reverse_episode": "9-4",
+      "interval_gap": 3,
+      "appearance_distance": 0.11707056226116996
+    }
+  },
+  {
+    "clip_id": "007935",
+    "bin": 4,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0004",
+    "pair_id": 2,
+    "exchange": "007976",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 36,
+    "accepted_positive": [
+      "002890",
+      "005797",
+      "006642",
+      "006849"
+    ],
+    "accepted_reverse": [
+      "002887",
+      "004483",
+      "004532"
+    ],
+    "selected": {
+      "positive": "002890",
+      "reverse": "002887",
+      "positive_episode": "9-1",
+      "reverse_episode": "9-1",
+      "interval_gap": 3,
+      "appearance_distance": 0.1948113631503401
+    }
+  },
+  {
+    "clip_id": "007949",
+    "bin": 2,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 1,
+    "exchange": "008018",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 20,
+    "accepted_positive": [
+      "002110",
+      "006847"
+    ],
+    "accepted_reverse": [
+      "006194",
+      "007228",
+      "007229"
+    ],
+    "selected": {
+      "positive": "006847",
+      "reverse": "006194",
+      "positive_episode": "11-6",
+      "reverse_episode": "11-3",
+      "interval_gap": null,
+      "appearance_distance": 0.194915047792535
+    }
+  },
+  {
+    "clip_id": "007954",
+    "bin": 3,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 4,
+    "exchange": "008065",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 12,
+    "accepted_positive": [
+      "006189"
+    ],
+    "accepted_reverse": [
+      "007228"
+    ],
+    "selected": {
+      "positive": "006189",
+      "reverse": "007228",
+      "positive_episode": "11-3",
+      "reverse_episode": "11-7",
+      "interval_gap": null,
+      "appearance_distance": 0.31023285689638036
+    }
+  },
+  {
+    "clip_id": "007962",
+    "bin": 4,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 3,
+    "exchange": "008021",
+    "screen": [
+      "B",
+      "B"
+    ],
+    "reread": [
+      "B",
+      "LR"
+    ],
+    "screen_single": false,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 0,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "007976",
+    "bin": 4,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0004",
+    "pair_id": 2,
+    "exchange": "007935",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "RL",
+      "RL"
+    ],
+    "screen_single": true,
+    "strict": true,
+    "primary": true,
+    "occluded": false,
+    "presentations": 20,
+    "accepted_positive": [
+      "001731",
+      "003609"
+    ],
+    "accepted_reverse": [
+      "001210",
+      "001224",
+      "001225",
+      "003606",
+      "003627"
+    ],
+    "selected": {
+      "positive": "003609",
+      "reverse": "003606",
+      "positive_episode": "9-4",
+      "reverse_episode": "9-4",
+      "interval_gap": 3,
+      "appearance_distance": 0.11832954412401042
+    }
+  },
+  {
+    "clip_id": "008018",
+    "bin": 3,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 1,
+    "exchange": "007949",
+    "screen": [
+      "RL",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": true,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 12,
+    "accepted_positive": [
+      "006189"
+    ],
+    "accepted_reverse": [
+      "007228"
+    ],
+    "selected": {
+      "positive": "006189",
+      "reverse": "007228",
+      "positive_episode": "11-3",
+      "reverse_episode": "11-7",
+      "interval_gap": null,
+      "appearance_distance": 0.31023285689638036
+    }
+  },
+  {
+    "clip_id": "008021",
+    "bin": 3,
+    "direction": "LR",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 3,
+    "exchange": "007962",
+    "screen": [
+      "B",
+      "B"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": false,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 0,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  },
+  {
+    "clip_id": "008065",
+    "bin": 5,
+    "direction": "RL",
+    "episode": "11-10",
+    "subject_id": "sub-0003",
+    "pair_id": 4,
+    "exchange": "007954",
+    "screen": [
+      "B",
+      "RL"
+    ],
+    "reread": [
+      "B",
+      "B"
+    ],
+    "screen_single": false,
+    "strict": false,
+    "primary": false,
+    "occluded": false,
+    "presentations": 0,
+    "accepted_positive": [],
+    "accepted_reverse": [],
+    "selected": null
+  }
+]

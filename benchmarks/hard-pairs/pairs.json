@@ -1,0 +1,1727 @@
+{
+  "protocol": "Corrected graph v2 test labels, project narrative filter, >=2 annotated people, same episode and minute, >=8s onset separation. Exact match on actor count and five-bin speech mask. Change affect class set holding relation class set equal or change nonempty relation class set holding affect class set equal. Affect contrasts exclude other, uncertain and not_observable. Near/far = upper/lower quartile of eligible five-frame mean DINOv2 CLS cosine by task and episode. Greedy clip-disjoint matching per task, distance and episode in similarity order, ties by clip IDs. No neural data used in selection.",
+  "inputs": {
+    "graph_targets_v2.jsonl": "1a7476e6bded73d71278df0cbf82dff0c06e0809b11dc0a826748f9832e16022",
+    "exclusions.json": "279b7fa4286f94a633a45ccafd42b26cdae972d0c7bbe0d89b208646e546c804",
+    "test-episodes.json": "eace1397201bd2deb063b41ec49b1678724cd46658a4581fb0cf512c5a42229f",
+    "dino-matrix.npy": "7d8ee247589efe7b3a26742970548f1330484e43d323da708b65100b34e14df7"
+  },
+  "test_clips": 810,
+  "narrative_visible": 492,
+  "narrative_two_or_more": 409,
+  "cutoffs": {
+    "affect:11-10": {
+      "eligible_pairs": 64,
+      "q25": 0.5709532201290131,
+      "q75": 0.8710316717624664
+    },
+    "affect:7-10": {
+      "eligible_pairs": 70,
+      "q25": 0.5870676189661026,
+      "q75": 0.8180512934923172
+    },
+    "affect:9-10": {
+      "eligible_pairs": 70,
+      "q25": 0.5080887079238892,
+      "q75": 0.8765978366136551
+    },
+    "relation:11-10": {
+      "eligible_pairs": 4,
+      "q25": 0.6342441290616989,
+      "q75": 0.7924693524837494
+    },
+    "relation:7-10": {
+      "eligible_pairs": 6,
+      "q25": 0.5974083840847015,
+      "q75": 0.7282158136367798
+    },
+    "relation:9-10": {
+      "eligible_pairs": 38,
+      "q25": 0.619628056883812,
+      "q75": 0.7838886827230453
+    }
+  },
+  "pairs": [
+    {
+      "a": "008077",
+      "b": "008080",
+      "episode": "11-10",
+      "minute": 16,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9714597463607788,
+      "difficulty": "near"
+    },
+    {
+      "a": "007954",
+      "b": "007956",
+      "episode": "11-10",
+      "minute": 8,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9611189365386963,
+      "difficulty": "near"
+    },
+    {
+      "a": "007922",
+      "b": "007932",
+      "episode": "11-10",
+      "minute": 6,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9437252283096313,
+      "difficulty": "near"
+    },
+    {
+      "a": "007986",
+      "b": "007989",
+      "episode": "11-10",
+      "minute": 10,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement",
+        "joy"
+      ],
+      "dino": 0.9398593902587891,
+      "difficulty": "near"
+    },
+    {
+      "a": "008081",
+      "b": "008084",
+      "episode": "11-10",
+      "minute": 16,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9385174512863159,
+      "difficulty": "near"
+    },
+    {
+      "a": "008078",
+      "b": "008082",
+      "episode": "11-10",
+      "minute": 16,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.8916620016098022,
+      "difficulty": "near"
+    },
+    {
+      "a": "007935",
+      "b": "007948",
+      "episode": "11-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.2791639566421509,
+      "difficulty": "far"
+    },
+    {
+      "a": "007967",
+      "b": "007970",
+      "episode": "11-10",
+      "minute": 9,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "anger",
+        "neutral"
+      ],
+      "dino": 0.3367307484149933,
+      "difficulty": "far"
+    },
+    {
+      "a": "007997",
+      "b": "008005",
+      "episode": "11-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 4,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "joy"
+      ],
+      "dino": 0.3393169045448303,
+      "difficulty": "far"
+    },
+    {
+      "a": "008011",
+      "b": "008019",
+      "episode": "11-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.492885947227478,
+      "difficulty": "far"
+    },
+    {
+      "a": "007953",
+      "b": "007958",
+      "episode": "11-10",
+      "minute": 8,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "joy",
+        "neutral"
+      ],
+      "dino": 0.5083392858505249,
+      "difficulty": "far"
+    },
+    {
+      "a": "007956",
+      "b": "007959",
+      "episode": "11-10",
+      "minute": 8,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.5144880414009094,
+      "difficulty": "far"
+    },
+    {
+      "a": "007938",
+      "b": "007944",
+      "episode": "11-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.5250288248062134,
+      "difficulty": "far"
+    },
+    {
+      "a": "002657",
+      "b": "002662",
+      "episode": "7-10",
+      "minute": 15,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9470984935760498,
+      "difficulty": "near"
+    },
+    {
+      "a": "002643",
+      "b": "002648",
+      "episode": "7-10",
+      "minute": 14,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "anger"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9369558691978455,
+      "difficulty": "near"
+    },
+    {
+      "a": "002658",
+      "b": "002665",
+      "episode": "7-10",
+      "minute": 15,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger",
+        "joy"
+      ],
+      "labels_b": [
+        "amusement",
+        "joy"
+      ],
+      "dino": 0.9243583679199219,
+      "difficulty": "near"
+    },
+    {
+      "a": "002655",
+      "b": "002667",
+      "episode": "7-10",
+      "minute": 15,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement"
+      ],
+      "labels_b": [
+        "anger",
+        "joy"
+      ],
+      "dino": 0.9087055921554565,
+      "difficulty": "near"
+    },
+    {
+      "a": "002615",
+      "b": "002617",
+      "episode": "7-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger",
+        "neutral"
+      ],
+      "labels_b": [
+        "anger",
+        "surprise"
+      ],
+      "dino": 0.8669649958610535,
+      "difficulty": "near"
+    },
+    {
+      "a": "002542",
+      "b": "002547",
+      "episode": "7-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.824891984462738,
+      "difficulty": "near"
+    },
+    {
+      "a": "002598",
+      "b": "002606",
+      "episode": "7-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.2555348873138428,
+      "difficulty": "far"
+    },
+    {
+      "a": "002599",
+      "b": "002605",
+      "episode": "7-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.2600889205932617,
+      "difficulty": "far"
+    },
+    {
+      "a": "002671",
+      "b": "002683",
+      "episode": "7-10",
+      "minute": 16,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.31570225954055786,
+      "difficulty": "far"
+    },
+    {
+      "a": "002571",
+      "b": "002578",
+      "episode": "7-10",
+      "minute": 9,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "anger",
+        "neutral"
+      ],
+      "dino": 0.3809257745742798,
+      "difficulty": "far"
+    },
+    {
+      "a": "002581",
+      "b": "002584",
+      "episode": "7-10",
+      "minute": 10,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.4630618095397949,
+      "difficulty": "far"
+    },
+    {
+      "a": "002601",
+      "b": "002608",
+      "episode": "7-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "joy"
+      ],
+      "dino": 0.49188145995140076,
+      "difficulty": "far"
+    },
+    {
+      "a": "002536",
+      "b": "002548",
+      "episode": "7-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.5092018246650696,
+      "difficulty": "far"
+    },
+    {
+      "a": "002539",
+      "b": "002545",
+      "episode": "7-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.5108494162559509,
+      "difficulty": "far"
+    },
+    {
+      "a": "002586",
+      "b": "002593",
+      "episode": "7-10",
+      "minute": 10,
+      "task": "affect",
+      "people": 3,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement",
+        "neutral"
+      ],
+      "dino": 0.5448235273361206,
+      "difficulty": "far"
+    },
+    {
+      "a": "002640",
+      "b": "002650",
+      "episode": "7-10",
+      "minute": 14,
+      "task": "affect",
+      "people": 3,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "anger",
+        "neutral"
+      ],
+      "labels_b": [
+        "joy",
+        "neutral"
+      ],
+      "dino": 0.5695506930351257,
+      "difficulty": "far"
+    },
+    {
+      "a": "002537",
+      "b": "002547",
+      "episode": "7-10",
+      "minute": 7,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.5865268707275391,
+      "difficulty": "far"
+    },
+    {
+      "a": "005329",
+      "b": "005333",
+      "episode": "9-10",
+      "minute": 13,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9744349718093872,
+      "difficulty": "near"
+    },
+    {
+      "a": "005325",
+      "b": "005330",
+      "episode": "9-10",
+      "minute": 13,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy"
+      ],
+      "labels_b": [
+        "joy",
+        "neutral"
+      ],
+      "dino": 0.9725346565246582,
+      "difficulty": "near"
+    },
+    {
+      "a": "005322",
+      "b": "005324",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9562684297561646,
+      "difficulty": "near"
+    },
+    {
+      "a": "005311",
+      "b": "005316",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9498879313468933,
+      "difficulty": "near"
+    },
+    {
+      "a": "005275",
+      "b": "005277",
+      "episode": "9-10",
+      "minute": 9,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9322348833084106,
+      "difficulty": "near"
+    },
+    {
+      "a": "005361",
+      "b": "005363",
+      "episode": "9-10",
+      "minute": 15,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.9296614527702332,
+      "difficulty": "near"
+    },
+    {
+      "a": "005310",
+      "b": "005319",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.9283061623573303,
+      "difficulty": "near"
+    },
+    {
+      "a": "005340",
+      "b": "005350",
+      "episode": "9-10",
+      "minute": 14,
+      "task": "affect",
+      "people": 3,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "proximity"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "joy"
+      ],
+      "dino": 0.8960269093513489,
+      "difficulty": "near"
+    },
+    {
+      "a": "005312",
+      "b": "005318",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement",
+        "neutral"
+      ],
+      "dino": 0.8865667581558228,
+      "difficulty": "near"
+    },
+    {
+      "a": "005304",
+      "b": "005309",
+      "episode": "9-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.3412059545516968,
+      "difficulty": "far"
+    },
+    {
+      "a": "005317",
+      "b": "005324",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.34352803230285645,
+      "difficulty": "far"
+    },
+    {
+      "a": "005303",
+      "b": "005307",
+      "episode": "9-10",
+      "minute": 11,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.34516990184783936,
+      "difficulty": "far"
+    },
+    {
+      "a": "005359",
+      "b": "005365",
+      "episode": "9-10",
+      "minute": 15,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement"
+      ],
+      "dino": 0.3793222904205322,
+      "difficulty": "far"
+    },
+    {
+      "a": "005318",
+      "b": "005322",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.38597333431243896,
+      "difficulty": "far"
+    },
+    {
+      "a": "005328",
+      "b": "005339",
+      "episode": "9-10",
+      "minute": 13,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy",
+        "neutral"
+      ],
+      "labels_b": [
+        "amusement",
+        "neutral"
+      ],
+      "dino": 0.47025904059410095,
+      "difficulty": "far"
+    },
+    {
+      "a": "005344",
+      "b": "005348",
+      "episode": "9-10",
+      "minute": 14,
+      "task": "affect",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "communication"
+      ],
+      "labels_a": [
+        "joy",
+        "sadness"
+      ],
+      "labels_b": [
+        "neutral"
+      ],
+      "dino": 0.501599907875061,
+      "difficulty": "far"
+    },
+    {
+      "a": "008016",
+      "b": "008018",
+      "episode": "11-10",
+      "minute": 12,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "attention",
+        "communication"
+      ],
+      "dino": 0.959882378578186,
+      "difficulty": "near"
+    },
+    {
+      "a": "007998",
+      "b": "008001",
+      "episode": "11-10",
+      "minute": 11,
+      "task": "relation",
+      "people": 4,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "communication",
+        "proximity"
+      ],
+      "dino": 0.5804922580718994,
+      "difficulty": "far"
+    },
+    {
+      "a": "002531",
+      "b": "002533",
+      "episode": "7-10",
+      "minute": 6,
+      "task": "relation",
+      "people": 3,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication",
+        "proximity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.8435277938842773,
+      "difficulty": "near"
+    },
+    {
+      "a": "002636",
+      "b": "002639",
+      "episode": "7-10",
+      "minute": 13,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "anger",
+        "neutral"
+      ],
+      "labels_a": [
+        "attention",
+        "communication"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.7463937997817993,
+      "difficulty": "near"
+    },
+    {
+      "a": "002674",
+      "b": "002682",
+      "episode": "7-10",
+      "minute": 16,
+      "task": "relation",
+      "people": 4,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "proximity"
+      ],
+      "labels_b": [
+        "attention"
+      ],
+      "dino": 0.4192299246788025,
+      "difficulty": "far"
+    },
+    {
+      "a": "002527",
+      "b": "002532",
+      "episode": "7-10",
+      "minute": 6,
+      "task": "relation",
+      "people": 3,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication",
+        "proximity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.5861179828643799,
+      "difficulty": "far"
+    },
+    {
+      "a": "005281",
+      "b": "005283",
+      "episode": "9-10",
+      "minute": 10,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "proximity"
+      ],
+      "labels_b": [
+        "attention"
+      ],
+      "dino": 0.9889702796936035,
+      "difficulty": "near"
+    },
+    {
+      "a": "005268",
+      "b": "005271",
+      "episode": "9-10",
+      "minute": 9,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "proximity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.9510626792907715,
+      "difficulty": "near"
+    },
+    {
+      "a": "005346",
+      "b": "005348",
+      "episode": "9-10",
+      "minute": 14,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "shared_activity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.9166169762611389,
+      "difficulty": "near"
+    },
+    {
+      "a": "005272",
+      "b": "005275",
+      "episode": "9-10",
+      "minute": 9,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "amusement",
+        "neutral"
+      ],
+      "labels_a": [
+        "attention",
+        "communication"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.8999547362327576,
+      "difficulty": "near"
+    },
+    {
+      "a": "005270",
+      "b": "005277",
+      "episode": "9-10",
+      "minute": 9,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "proximity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.8830557465553284,
+      "difficulty": "near"
+    },
+    {
+      "a": "005258",
+      "b": "005262",
+      "episode": "9-10",
+      "minute": 8,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "proximity"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.881341814994812,
+      "difficulty": "near"
+    },
+    {
+      "a": "005250",
+      "b": "005264",
+      "episode": "9-10",
+      "minute": 8,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "attention"
+      ],
+      "dino": 0.798157811164856,
+      "difficulty": "near"
+    },
+    {
+      "a": "005265",
+      "b": "005267",
+      "episode": "9-10",
+      "minute": 9,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "proximity"
+      ],
+      "dino": 0.03338579833507538,
+      "difficulty": "far"
+    },
+    {
+      "a": "005247",
+      "b": "005249",
+      "episode": "9-10",
+      "minute": 7,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "proximity"
+      ],
+      "dino": 0.265278160572052,
+      "difficulty": "far"
+    },
+    {
+      "a": "005221",
+      "b": "005233",
+      "episode": "9-10",
+      "minute": 6,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "attention"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.3785254657268524,
+      "difficulty": "far"
+    },
+    {
+      "a": "005313",
+      "b": "005322",
+      "episode": "9-10",
+      "minute": 12,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "attention",
+        "communication"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.39606958627700806,
+      "difficulty": "far"
+    },
+    {
+      "a": "005302",
+      "b": "005309",
+      "episode": "9-10",
+      "minute": 11,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "attention"
+      ],
+      "labels_b": [
+        "communication"
+      ],
+      "dino": 0.44974225759506226,
+      "difficulty": "far"
+    },
+    {
+      "a": "005254",
+      "b": "005258",
+      "episode": "9-10",
+      "minute": 8,
+      "task": "relation",
+      "people": 2,
+      "speech_bins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "held_field": [
+        "neutral"
+      ],
+      "labels_a": [
+        "communication"
+      ],
+      "labels_b": [
+        "proximity"
+      ],
+      "dino": 0.6171971559524536,
+      "difficulty": "far"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+.DS_Store
+.env*
+/data/
+/cache/
+/outputs/
+benchmarks/identity-direction/scores.json

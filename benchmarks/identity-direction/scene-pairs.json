@@ -1,0 +1,187 @@
+[
+  {
+    "clip_id": "002636",
+    "all_pairs": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005257",
+    "all_pairs": [],
+    "selected": null
+  },
+  {
+    "clip_id": "005358",
+    "all_pairs": [
+      {
+        "positive": "002890",
+        "reverse": "002879",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 11,
+        "appearance_distance": 0.1632282492658238,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      },
+      {
+        "positive": "002890",
+        "reverse": "002881",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 9,
+        "appearance_distance": 0.15447568043446824,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      },
+      {
+        "positive": "002890",
+        "reverse": "002888",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 2,
+        "appearance_distance": 0.11238542079509894,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      },
+      {
+        "positive": "002901",
+        "reverse": "002879",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 22,
+        "appearance_distance": 0.1418885094973763,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      },
+      {
+        "positive": "002901",
+        "reverse": "002881",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 20,
+        "appearance_distance": 0.16170966927632313,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      },
+      {
+        "positive": "002901",
+        "reverse": "002888",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 13,
+        "appearance_distance": 0.14240469347051565,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      }
+    ],
+    "selected": {
+      "positive": "002890",
+      "reverse": "002888",
+      "positive_episode": "9-1",
+      "reverse_episode": "9-1",
+      "interval_gap": 2,
+      "appearance_distance": 0.11238542079509894,
+      "scene_outfit": "bedroom-pink-dress_white-shirt",
+      "same_camera": false
+    }
+  },
+  {
+    "clip_id": "005363",
+    "all_pairs": [
+      {
+        "positive": "003609",
+        "reverse": "003606",
+        "positive_episode": "9-4",
+        "reverse_episode": "9-4",
+        "interval_gap": 3,
+        "appearance_distance": 0.11707056226116996,
+        "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+        "same_camera": false
+      },
+      {
+        "positive": "003609",
+        "reverse": "003619",
+        "positive_episode": "9-4",
+        "reverse_episode": "9-4",
+        "interval_gap": 10,
+        "appearance_distance": 0.03157758761747609,
+        "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+        "same_camera": false
+      }
+    ],
+    "selected": {
+      "positive": "003609",
+      "reverse": "003606",
+      "positive_episode": "9-4",
+      "reverse_episode": "9-4",
+      "interval_gap": 3,
+      "appearance_distance": 0.11707056226116996,
+      "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+      "same_camera": false
+    }
+  },
+  {
+    "clip_id": "007935",
+    "all_pairs": [
+      {
+        "positive": "002890",
+        "reverse": "002887",
+        "positive_episode": "9-1",
+        "reverse_episode": "9-1",
+        "interval_gap": 3,
+        "appearance_distance": 0.1948113631503401,
+        "scene_outfit": "bedroom-pink-dress_white-shirt",
+        "same_camera": false
+      }
+    ],
+    "selected": {
+      "positive": "002890",
+      "reverse": "002887",
+      "positive_episode": "9-1",
+      "reverse_episode": "9-1",
+      "interval_gap": 3,
+      "appearance_distance": 0.1948113631503401,
+      "scene_outfit": "bedroom-pink-dress_white-shirt",
+      "same_camera": false
+    }
+  },
+  {
+    "clip_id": "007949",
+    "all_pairs": [],
+    "selected": null
+  },
+  {
+    "clip_id": "007976",
+    "all_pairs": [
+      {
+        "positive": "003609",
+        "reverse": "003606",
+        "positive_episode": "9-4",
+        "reverse_episode": "9-4",
+        "interval_gap": 3,
+        "appearance_distance": 0.11832954412401042,
+        "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+        "same_camera": false
+      },
+      {
+        "positive": "003609",
+        "reverse": "003627",
+        "positive_episode": "9-4",
+        "reverse_episode": "9-4",
+        "interval_gap": 18,
+        "appearance_distance": 0.02040848321436317,
+        "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+        "same_camera": true
+      }
+    ],
+    "selected": {
+      "positive": "003609",
+      "reverse": "003627",
+      "positive_episode": "9-4",
+      "reverse_episode": "9-4",
+      "interval_gap": 18,
+      "appearance_distance": 0.02040848321436317,
+      "scene_outfit": "apartment-music-purple-track-jacket_green-plaid",
+      "same_camera": true
+    }
+  }
+]

@@ -1,0 +1,422 @@
+{
+  "reference": "93ecf1d8434f669b16b7b9c2f7cd1fbd7c1e272e850202679ea80ff5fcb705fd",
+  "cohort_sha256": "bf91558e39d1a7ceaa1252c9eab707877ea72dba607daed9e220600060a139d7",
+  "relation_order": [
+    "attention",
+    "communication",
+    "physical_contact",
+    "support",
+    "conflict",
+    "cooperation",
+    "proximity",
+    "shared_activity",
+    "other"
+  ],
+  "observations": 1620,
+  "clips": 810,
+  "prior_thresholds": {
+    "presence": 0.15,
+    "affect": [
+      0.05,
+      0.05,
+      0.1,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.5,
+      0.05,
+      0.5,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "relation": [
+      0.05,
+      0.3,
+      0.05,
+      0.5,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.5
+    ],
+    "speech": 0.05
+  },
+  "prior": {
+    "restricted": {
+      "macro": 0.0897137569110818,
+      "micro": 0.35826819001803967,
+      "attention": 0.08470714381450208,
+      "candidate_pair_bins": 21264,
+      "annotated_positive": 8932,
+      "predicted_positive": 24328,
+      "true_positive": 5958,
+      "fp_by_class": [
+        6533,
+        3976,
+        0,
+        0,
+        0,
+        0,
+        7861,
+        0,
+        0
+      ],
+      "tp_by_class": [
+        316,
+        5210,
+        0,
+        0,
+        0,
+        0,
+        432,
+        0,
+        0
+      ],
+      "annotated_by_class": [
+        612,
+        7454,
+        114,
+        5,
+        15,
+        12,
+        659,
+        61,
+        0
+      ]
+    },
+    "all_ordered_nonself": {
+      "macro": 0.05485145283386097,
+      "micro": 0.19098602384921143,
+      "attention": 0.04160084254870985,
+      "candidate_pair_bins": 243000,
+      "annotated_positive": 8932,
+      "predicted_positive": 53460,
+      "true_positive": 5958,
+      "fp_by_class": [
+        14264,
+        12610,
+        0,
+        0,
+        0,
+        0,
+        20628,
+        0,
+        0
+      ],
+      "tp_by_class": [
+        316,
+        5210,
+        0,
+        0,
+        0,
+        0,
+        432,
+        0,
+        0
+      ],
+      "annotated_by_class": [
+        612,
+        7454,
+        114,
+        5,
+        15,
+        12,
+        659,
+        61,
+        0
+      ]
+    },
+    "ignored_fp": 29132
+  },
+  "seeds": [
+    {
+      "seed": 20261121,
+      "checkpoint_sha256": "f76ff41cd1552077a01fcabcb8a585b9a1daf32ee85a745e9754173ebad1513b",
+      "threshold_sha256": "abe44e5ae932a4036ce97cf760b590ad460e87a747be06cfff11470e5457ad00",
+      "decisions_sha256": "8ef960b7febd78e8713514fa13738ea013ec8273bd54a2be9f9c2b8475f5ae7e",
+      "restricted": {
+        "macro": 0.09373840740916246,
+        "micro": 0.3212688323917137,
+        "attention": 0.07988440499535555,
+        "candidate_pair_bins": 21264,
+        "annotated_positive": 8932,
+        "predicted_positive": 25052,
+        "true_positive": 5459,
+        "fp_by_class": [
+          8690,
+          2645,
+          1380,
+          0,
+          0,
+          0,
+          6878,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          387,
+          4684,
+          30,
+          0,
+          0,
+          0,
+          358,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "all_ordered_nonself": {
+        "macro": 0.058812081226880926,
+        "micro": 0.18199699949991666,
+        "attention": 0.042487786133831036,
+        "candidate_pair_bins": 243000,
+        "annotated_positive": 8932,
+        "predicted_positive": 51058,
+        "true_positive": 5459,
+        "fp_by_class": [
+          17218,
+          10221,
+          2192,
+          0,
+          0,
+          0,
+          15968,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          387,
+          4684,
+          30,
+          0,
+          0,
+          0,
+          358,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "ignored_fp": 26006
+    },
+    {
+      "seed": 20261122,
+      "checkpoint_sha256": "1391a02aa918783714be0717e0d1817d0119ff576b52198a230dd78bebaa00bc",
+      "threshold_sha256": "9972591b36c9b0d1229beca77dc42a5d7e2203f38e0c44cc30968a82abe4b88c",
+      "decisions_sha256": "dcbfb21be0a1d7c09f4e96e0ff9f8861b7e603e8128d8150d3941ab66ef8d55a",
+      "restricted": {
+        "macro": 0.08802717143507693,
+        "micro": 0.35900364387882744,
+        "attention": 0.07410874483189016,
+        "candidate_pair_bins": 21264,
+        "annotated_positive": 8932,
+        "predicted_positive": 27842,
+        "true_positive": 6601,
+        "fp_by_class": [
+          11732,
+          6189,
+          2236,
+          0,
+          0,
+          0,
+          1084,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          475,
+          6023,
+          30,
+          0,
+          0,
+          0,
+          73,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "all_ordered_nonself": {
+        "macro": 0.05404211133203267,
+        "micro": 0.21201220491408382,
+        "attention": 0.04108818822715281,
+        "candidate_pair_bins": 243000,
+        "annotated_positive": 8932,
+        "predicted_positive": 53338,
+        "true_positive": 6601,
+        "fp_by_class": [
+          22034,
+          16509,
+          3090,
+          0,
+          0,
+          0,
+          5104,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          475,
+          6023,
+          30,
+          0,
+          0,
+          0,
+          73,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "ignored_fp": 25496
+    },
+    {
+      "seed": 20261123,
+      "checkpoint_sha256": "b330594e79c631fb52034b2aa661942c564f04a57aab765c22ceba2e60ea97d2",
+      "threshold_sha256": "7ebd227761179e3396cc48942bc5b380f8b64e5584a5bd782adceeb9f696a73a",
+      "decisions_sha256": "c671c8936b2155c42963751bbf139a5f5ebd5372f0e97e8b20af3e3e81594aba",
+      "restricted": {
+        "macro": 0.08904413569557572,
+        "micro": 0.44994487712934317,
+        "attention": 0.07336809926272253,
+        "candidate_pair_bins": 21264,
+        "annotated_positive": 8932,
+        "predicted_positive": 19187,
+        "true_positive": 6326,
+        "fp_by_class": [
+          4745,
+          6210,
+          882,
+          0,
+          0,
+          0,
+          1024,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          204,
+          6038,
+          23,
+          0,
+          0,
+          0,
+          61,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "all_ordered_nonself": {
+        "macro": 0.056077871847002386,
+        "micro": 0.2793244287448946,
+        "attention": 0.05061406773353182,
+        "candidate_pair_bins": 243000,
+        "annotated_positive": 8932,
+        "predicted_positive": 36363,
+        "true_positive": 6326,
+        "fp_by_class": [
+          7245,
+          16642,
+          1332,
+          0,
+          0,
+          0,
+          4818,
+          0,
+          0
+        ],
+        "tp_by_class": [
+          204,
+          6038,
+          23,
+          0,
+          0,
+          0,
+          61,
+          0,
+          0
+        ],
+        "annotated_by_class": [
+          612,
+          7454,
+          114,
+          5,
+          15,
+          12,
+          659,
+          61,
+          0
+        ]
+      },
+      "ignored_fp": 17176
+    }
+  ],
+  "means": {
+    "restricted": {
+      "macro": 0.09026990484660503,
+      "micro": 0.3767391177999615,
+      "attention": 0.07578708302998942
+    },
+    "all_ordered_nonself": {
+      "macro": 0.05631068813530533,
+      "micro": 0.22444454438629835,
+      "attention": 0.04473001403150523
+    }
+  }
+}
