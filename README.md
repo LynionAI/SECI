@@ -1,10 +1,10 @@
-# SECI
-
-**Social, Emotional, and Cognitive Annotations for Brain-Conditioned Video Understanding and Reconstruction**
+# SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction
 
 SECI represents four seconds of a filmed interaction as a graph over five time bins. Each record describes the visible actors, their observable behavior and affect, and directed relations between them. The benchmark asks which parts of that graph can be recovered from a viewer's EEG and fMRI, and which survive video reconstruction. NeuroSECI is the reference model.
 
 The [SECI dataset](https://huggingface.co/datasets/LYNION28/SECI) contains the graph releases, observation index and independent human annotations. The original stimuli and preprocessed recordings are distributed by the [CineBrain authors](https://huggingface.co/datasets/Fudan-fMRI/CineBrain). Use the CineBrain distribution to obtain those files and cite CineBrain alongside SECI when using the paired data. The repository's MIT license covers its code. The source recordings and footage remain subject to the upstream access terms.
+
+The [paper resource index](https://huggingface.co/datasets/LYNION28/SECI/blob/main/resources/README.md) links the numbered supplements, R1–R5 study files and scorer entry points. The [architecture and modality comparison](benchmarks/decoder-comparison/README.md) accompanies the controlled refits. The [released comparison tables](https://huggingface.co/datasets/LYNION28/SECI/tree/main/benchmarks/decoder-comparison) include matched and exchanged results by seed and query.
 
 ## Replay the benchmark
 
@@ -28,7 +28,7 @@ python benchmarks/identity-direction/score_pairs.py benchmarks/identity-directio
 
 The spatial control gives 0/24 source clips at rank one with matched recordings under each retrieval rule. The corresponding visual cosine changes by +0.00124 and −0.00914 when moving from exchanged to matched recordings. The graph, actor-direction and visual metrics each measure a different outcome.
 
-The two human blind evaluations can be replayed independently of model fitting. Download the blind-evaluation folder from the [SECI annotation snapshot](https://huggingface.co/datasets/LYNION28/SECI/tree/faa9c508ba224b935fb04aa44c09e0193fbf09c3) with the path filter below, then run the scorer. It keeps affect and relation choices separate, retains indistinguishable judgments and distinguishes source-verified gaze from conditions where both assessors also verified the donor.
+The two human blind evaluations can be replayed independently of model fitting. Download the reader-study folders from the [SECI annotation snapshot](https://huggingface.co/datasets/LYNION28/SECI/tree/b894d87b78f6acc8ff190a87c8218076706c6d25) with the path filter below, then run the scorer. It keeps affect and relation choices separate, retains indistinguishable judgments and distinguishes source-verified gaze from conditions where both assessors also verified the donor.
 
 ```sh
 python -m pip install huggingface_hub
@@ -38,13 +38,21 @@ python -m pip install huggingface_hub
 from huggingface_hub import snapshot_download
 
 snapshot_download("LYNION28/SECI", repo_type="dataset",
-                  revision="faa9c508ba224b935fb04aa44c09e0193fbf09c3",
-                  allow_patterns=["human/blind/*"], local_dir="data/seci")
+                  revision="b894d87b78f6acc8ff190a87c8218076706c6d25",
+                  allow_patterns=["human/blind/*", "human/layered-attention-agreement/*",
+                                  "human/online-resource-11/*", "human/r5-gaze-audit/*"],
+                  local_dir="data/seci")
 ```
 
 ```sh
 python data/seci/human/blind/score_human.py --output blind-results.json
+python data/seci/human/layered-attention-agreement/layered_agreement.py --output outputs/agreement
+python data/seci/human/online-resource-11/verify_standalone.py
+python data/seci/human/online-resource-11/fourth-reader/code/verify_bundle.py
+python data/seci/human/r5-gaze-audit/score_r5.py --output outputs/r5.json
 ```
+
+The first two readers supplied jointly valid graphs for 245 clips. R3 reviewed 200 held-out clips, and R4 followed up on 99 of those clips. Their shared-direction evaluations cover 21 and 27 queries, respectively, with 16 in common. The R5 audit uses one fixed pair and bin in 202 eligible clips from the original 245. The checks run on portable scoring files distributed alongside the annotations.
 
 ## Prepare the neural inputs
 
@@ -61,7 +69,7 @@ from huggingface_hub import hf_hub_download
 
 for filename in ("observations.csv", "graphs/original.jsonl", "graphs/revised.jsonl"):
     hf_hub_download("LYNION28/SECI", filename=filename, repo_type="dataset",
-                    revision="faa9c508ba224b935fb04aa44c09e0193fbf09c3",
+                    revision="b894d87b78f6acc8ff190a87c8218076706c6d25",
                     local_dir="data/seci")
 ```
 
