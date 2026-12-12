@@ -53,9 +53,9 @@ nav a.active:after,nav a:hover:after{transform:scaleX(1)}
 .soon{color:#626c80;border:1.5px solid #d0d4db;background:#ffffffad;padding:0 16px;gap:7px}
 .soon small{font-size:12px;font-weight:800;background:#edeff4;color:#58637a;padding:4px 7px;border-radius:8px}
 .credits{padding:32px 0 36px;border-top:1.5px dashed #ccd4df;text-align:center}
-.authors{display:flex;justify-content:center;flex-wrap:wrap;align-items:baseline}
-.authors{max-width:1050px;margin:auto;gap:2px 21px;font-size:17.5px;line-height:1.65;font-weight:680;color:#45516b}
-.authors>*{white-space:nowrap}
+.authors{--author-space:8px;max-width:1000px;margin:auto;text-wrap:balance;font-size:17.5px;line-height:1.65;font-weight:680;color:#45516b}
+.authors :is(a,span){display:inline-block;white-space:nowrap;margin:1px var(--author-space)}
+.corresponding-authors{display:flex;align-items:baseline;justify-content:center;column-gap:.25em}
 .authors a{color:#185ba2;font-size:1.075em;font-weight:810;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#a4c5e4;text-underline-offset:4px}
 .authors a:hover{color:#103e78;text-decoration-color:currentColor}
 .authors span sup{color:inherit}
@@ -67,7 +67,6 @@ sup{position:relative;vertical-align:baseline;font-size:.64em;top:-.6em;color:#3
 .logo-box img{height:48px;width:100%;object-fit:contain;mix-blend-mode:multiply}
 .sjtu img{height:65px}
 .lynion img{height:64px}
-.affiliation:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
 .affiliation sup{font-size:.73em;top:-.48em}
 .institutions sup,.correspond sup{margin-right:2px}
 .correspond{margin-top:15px;font-size:14px}
@@ -153,7 +152,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .title{font-size:clamp(25px,3vw,32px)}
   .actions{gap:10px}.btn{padding-inline:16px}.soon{padding-inline:12px}
   .findings{gap:3%}.dots-chart{padding:24px}
-  .authors{font-size:16.5px;gap:2px 16px}
+  .authors{font-size:16.5px;--author-space:6px}
   .institutions{font-size:13px;gap:10px}
   .logo-box{height:44px}.logo-box img{height:39px}
   .sjtu img,.lynion img{height:53px}
@@ -187,7 +186,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .wordmark{margin:0 auto 12px;font-size:clamp(75px,19vw,94px)}
   .title{font-size:clamp(22px,5.9vw,30px);line-height:1.22;letter-spacing:-.025em;max-width:500px}
   .actions .btn{min-height:43px}
-  .credits{padding:26px 0 28px}.authors{font-size:15.5px;gap:3px 13px;line-height:1.55}
+  .credits{padding:26px 0 28px}.authors{font-size:15.5px;--author-space:4px;line-height:1.55}
   .institutions{font-size:13px;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px 12px;max-width:430px}
   .affiliation{gap:5px;width:100%}
   .affiliation:last-child{grid-column:1/-1;width:48%;justify-self:center}
@@ -229,7 +228,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .wrap{width:calc(100% - 32px)}
   .actions{gap:7px}.actions .btn{padding-inline:9px;font-size:13px;gap:5px}
   .actions .ico{width:15px}.actions .soon .ico{display:none}
-  .switch button{font-size:13px}.authors{font-size:14px;gap:4px 9px}
+  .switch button{font-size:13px}.authors{font-size:14px;--author-space:2px}
   .stats dd{font-size:29px}.stats dt{font-size:13px}
   .cite .btn{font-size:13px;padding-inline:13px}
 }
@@ -326,6 +325,6 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .pipeline figcaption:before{content:"Scroll across the diagram for the full view. "}
 }
 @media(max-width:720px){
-  .authors{row-gap:6px}
+  .authors :is(a,span){margin-block:3px}
   .method{margin-top:34px}
 }
