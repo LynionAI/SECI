@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction</title>
+  <meta name="description" content="Can a reconstructed video preserve who looks at whom? Explore SECI event graphs, EEG and fMRI decoding results, and three reconstruction examples from CineBrain.">
+  <meta name="theme-color" content="#fffdf7">
+  <meta property="og:title" content="SECI · Social, Emotional, and Cognitive Interactions">
+  <meta property="og:description" content="A benchmark for testing which social events survive brain decoding and video reconstruction. Explore the paper, code and annotations.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lynionai.github.io/SECI/assets/share.png">
+  <meta property="og:image:alt" content="SECI’s two cartoon brain mascots sitting on a filmstrip.">
+  <meta property="og:url" content="https://lynionai.github.io/SECI/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://lynionai.github.io/SECI/">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.31-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.45 11.45 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></symbol>
+  <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.5" ry="3.2"/><path d="M3.5 5v14c0 4.3 17 4.3 17 0V5M3.5 12c0 4.3 17 4.3 17 0"/></symbol>
+  <symbol id="paper" viewBox="0 0 24 24"><path d="M13 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V9ZM13 2v7h7M8 13h8m-8 4h6"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5q-2 0-2 2v10q0 2 2 2"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="5"/></symbol>
+  <symbol id="wave" viewBox="0 0 38 26"><path d="M2 13h4l3-6 4 14 5-19 5 22 4-15 3 7 2-3h4"/></symbol>
+</svg>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top" aria-label="SECI home"><img src="assets/seci.webp" width="54" height="49" alt="">SECI</a>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+    <nav id="nav" aria-label="Project sections">
+      <a href="#overview">Overview</a><a href="#graph">Event graph</a><a href="#reconstruction">Reconstruction</a><a href="#results">Results</a><a href="#citation">Citation</a>
+    </nav>
+    <a href="https://github.com/LynionAI" class="org">LynionAI <svg class="ico"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+<main id="main">
+<section class="intro" id="overview">
+  <div class="wrap">
+    <div class="hero">
+      <div class="headline">
+        <h1><span class="wordmark">SECI<span class="colon">:</span><svg class="flair" viewBox="0 0 48 53" aria-hidden="true"><path d="m6 24 6-17M20 31 37 15M26 45l16-3"/></svg></span>
+          <span class="title">Benchmarking <span class="underline">Social Event Fidelity</span> <span class="title-line">in Brain-Conditioned Video</span> <span class="title-line">Understanding and Reconstruction</span></span></h1>
+        <div class="actions">
+          <a class="btn code" href="https://github.com/LynionAI/SECI"><svg class="ico"><use href="#gh"/></svg>Code</a>
+          <a class="btn data" href="https://huggingface.co/datasets/LYNION28/SECI"><svg class="ico"><use href="#db"/></svg>Dataset</a>
+          <span class="btn soon" id="arxiv" aria-label="arXiv preprint coming soon"><svg class="ico"><use href="#paper"/></svg>arXiv <small>Soon</small></span>
+        </div>
+      </div>
+      <a class="hero-art" href="#graph" aria-label="Explore the four-second event graph">
+        <img fetchpriority="high" alt="A blue brain wearing EEG sensors and an orange brain with popcorn share a moment on a filmstrip." src="assets/cinema.webp" width="1536" height="1024">
+      </a>
+    </div>
+    <div class="credits">
+      <div class="authors">
+        <a href="https://hharr1son.github.io/" title="Shuai Huang · Personal homepage" aria-label="Shuai Huang · Personal homepage" target="_blank" rel="noopener noreferrer">Shuai Huang<sup>1,5</sup></a> <a href="https://dblp.org/pid/322/3946.html" title="Haodong Jing · DBLP profile" aria-label="Haodong Jing · DBLP profile" target="_blank" rel="noopener noreferrer">Haodong Jing<sup>2,5</sup></a> <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Jiaqi+Zhang%22+%22Jiangsu+University%22" title="Jiaqi Zhang · Search Google Scholar · Jiangsu University" aria-label="Jiaqi Zhang · Search Google Scholar · Jiangsu University" target="_blank" rel="noopener noreferrer">Jiaqi Zhang<sup>3,5</sup></a> <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Zhehao+Xiao%22+%22Fudan+University%22" title="Zhehao Xiao · Search Google Scholar · Fudan University" aria-label="Zhehao Xiao · Search Google Scholar · Fudan University" target="_blank" rel="noopener noreferrer">Zhehao Xiao<sup>1,5</sup></a> <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Wenbo+Li%22+%22Fudan+University%22" title="Wenbo Li · Search Google Scholar · Fudan University" aria-label="Wenbo Li · Search Google Scholar · Fudan University" target="_blank" rel="noopener noreferrer">Wenbo Li<sup>1</sup></a> <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Shuhui+Zheng%22+%22Fudan+University%22" title="Shuhui Zheng · Search Google Scholar · Fudan University" aria-label="Shuhui Zheng · Search Google Scholar · Fudan University" target="_blank" rel="noopener noreferrer">Shuhui Zheng<sup>1</sup></a> <a href="https://dblp.org/pid/379/0824.html" title="Chendong Qin · DBLP profile" aria-label="Chendong Qin · DBLP profile" target="_blank" rel="noopener noreferrer">Chendong Qin<sup>4,5</sup></a>
+        <a href="https://www.semanticscholar.org/author/2372401208" title="Yongwei Zheng · Semantic Scholar profile" aria-label="Yongwei Zheng · Semantic Scholar profile" target="_blank" rel="noopener noreferrer">Yongwei Zheng<sup>5</sup></a> <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Hengyu+Zhang%22+%22Fudan+University%22" title="Hengyu Zhang · Search Google Scholar · Fudan University" aria-label="Hengyu Zhang · Search Google Scholar · Fudan University" target="_blank" rel="noopener noreferrer">Hengyu Zhang<sup>1</sup></a> <a href="https://faculty.xjtu.edu.cn/musaqy/" title="Yongqiang Ma · Xi’an Jiaotong University profile" aria-label="Yongqiang Ma · Xi’an Jiaotong University profile" target="_blank" rel="noopener noreferrer">Yongqiang Ma<sup>2</sup></a> <a href="https://www.hmshan.io/" title="Hongming Shan · Personal homepage" aria-label="Hongming Shan · Personal homepage" target="_blank" rel="noopener noreferrer">Hongming Shan<sup>1</sup></a> <a href="https://faculty.xjtu.edu.cn/chenbd/" title="Badong Chen · Xi’an Jiaotong University profile" aria-label="Badong Chen · Xi’an Jiaotong University profile" target="_blank" rel="noopener noreferrer">Badong Chen<sup>2*</sup></a> <a href="https://ai.fudan.edu.cn/zjp/list.htm" title="Junping Zhang · Fudan University profile" aria-label="Junping Zhang · Fudan University profile" target="_blank" rel="noopener noreferrer">Junping Zhang<sup>1*</sup></a>
+      </div>
+      <div class="institutions">
+        <span><sup>1</sup>Fudan University</span> <span><sup>2</sup>Xi’an Jiaotong University</span> <span><sup>3</sup>Jiangsu University</span> <span><sup>4</sup>Shanghai Jiao Tong University</span> <span><sup>5</sup>Lynion Technology</span>
+      </div>
+      <p class="correspond"><sup>*</sup> Corresponding authors</p>
+    </div>
+  </div>
+</section>
+<section class="summary band">
+  <div class="wrap narrow">
+    <h2>Who’s looking at whom?</h2>
+    <p>A video reconstruction can put the right two people in the right room and still reverse the direction of a glance. <strong>SECI</strong> (Social, Emotional, and Cognitive Interactions) tests which details of an interaction we can recover from a viewer’s EEG and fMRI, and which survive when a model reconstructs the scene.</p>
+    <details class="abstract"><summary>Read the full abstract</summary><p>Visual similarity alone cannot establish whether a brain-conditioned video reconstruction preserves the social events depicted in the original stimulus. A reconstruction may retain the scene and its actors while changing who attends to, communicates with, or interacts with whom. To address this gap, we introduce Social, Emotional, and Cognitive Interactions (SECI), a benchmark linking machine-generated event graphs for 8,100 CineBrain clips to 32,400 participant–clip observations. The graphs represent speech, affect, and directed interactions across five temporal bins. On 156 representative clips, independent annotations from two readers yielded an F1 of 0.322 for attention within the same bin and 0.179 when actor identity and direction also had to match. A fifth reader, blinded to prior judgments, audited one actor pair and time bin in 202 of the 245 jointly annotated clips, confirming gaze in 13 of 14 jointly marked cases and the shared direction in three of six. We further evaluate five neural decoders using electroencephalography (EEG), functional magnetic resonance imaging (fMRI), or both. All five joint decoders exceeded the training prior in actor-presence timing, but none surpassed it in directed-relation macro F1. Across decoders, exchanging recordings changed 0.1% to 13.8% of direction decisions, without a clear accuracy advantage for matched recordings. A third reader reviewed 200 held-out clips. On 37 attention queries, human evaluation increased the matched F1 of the original NeuroSECI decoder from 0.1724 to 0.5235, while exchanging recordings changed human-scored F1 by only 0.0011. A fourth reader verified actor identities or localized interactions in 99 clips. The original decoder agreed with the human direction on 16 of 27 eligible queries under either recording assignment. Finally, two blinded readers confirmed the original actors and gaze direction in 9 of 21 reconstructions using visually selected inputs, but in none using brain-selected inputs. We provide the <a href="https://huggingface.co/datasets/LYNION28/SECI">SECI annotations</a> and <a href="https://github.com/LynionAI/SECI">SECI benchmark code</a>.</p></details>
+  </div>
+  <dl class="stats wrap">
+    <div><dt>CineBrain clips</dt><dd>8,100</dd></div>
+    <div><dt>Participant–clip observations</dt><dd>32,400</dd></div>
+    <div><dt>Paired EEG + fMRI records</dt><dd>16,192</dd></div>
+    <div><dt>Directed relations</dt><dd>11,958</dd></div>
+  </dl>
+</section>
+<section class="wrap block" id="graph">
+  <div class="eyebrow">Event graph</div>
+  <h2>Four seconds at the aquarium</h2>
+  <p class="eg-intro">Each portrait represents a person in a CineBrain clip. An arrow shows who is looking at whom. Play the graph or pick one of the five 0.8-second intervals to see how their attention shifts.</p>
+  <div class="eg-panel" data-bin="2">
+    <div class="eg-header">
+      <span>Clip 005101 <span class="eg-split">· Validation</span></span>
+      <span class="eg-time">1.6–2.4 s</span>
+    </div>
+    <div class="eg-stage" aria-hidden="true">
+      <svg class="eg-water" viewBox="0 0 110 150">
+        <g id="eg-bubbles">
+        <g fill="none" stroke="#b1daeb" stroke-width="3"><circle cx="82" cy="36" r="6"/><circle cx="69" cy="14" r="10"/><circle cx="27" cy="87" r="5"/></g>
+        <g fill="#b1daeb"><path d="M33 56q24-27 51-2-24 25-51 10l-16 9V47Z"/><circle fill="#f0fbff" cx="69" cy="55" r="3"/>
+        <path d="M47 114q17-18 36 0-17 17-36 5l-12 7v-20Z"/><circle fill="#f0fbff" cx="74" cy="114" r="2"/></g>
+        </g>
+      </svg>
+      <div class="eg-actor eg-woman">
+        <svg class="eg-portrait" viewBox="0 0 128 128">
+          <defs><clipPath id="eg-crop-a"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+          <g clip-path="url(#eg-crop-a)" stroke="#172549" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+            <circle cx="64" cy="64" r="60" fill="#ffe2ca" stroke="none"/>
+            <path fill="#654456" d="M19 105Q10 99 19 73C22 64 11 23 51 15Q98 7 103 46L101 93Q94 113 19 105Z"/>
+            <path fill="#ff655f" d="M24 135Q25 93 63 92Q105 92 105 135Z"/>
+            <path fill="#fffdf3" d="M53 94L65 131 80 94"/>
+            <path fill="#f7ba95" d="M57 87v10q9 10 18 0v-9"/>
+            <path fill="#ffe0bf" d="M36 55Q21 47 24 63Q25 73 37 73C49 106 106 102 105 63Q106 23 73 24Q37 21 36 55Z"/>
+            <path fill="#654456" d="M31 51Q30 13 67 14Q99 13 104 51Q85 47 76 31Q69 48 38 54L35 64Z"/>
+            <path fill="none" stroke="#a67575" stroke-width="5" d="M37 37Q42 28 52 26"/>
+            <g stroke="none"><ellipse cx="49" cy="76" rx="7" ry="4" fill="#ff9b92"/><ellipse cx="96" cy="75" rx="6" ry="4" fill="#ff9b92"/></g>
+            <g fill="#fffcf6"><circle cx="58" cy="61" r="13"/><circle cx="92" cy="60" r="12"/><path d="M71 60Q75 57 80 60M45 59 35 56"/></g>
+            <g stroke="none" fill="#172549"><ellipse cx="62" cy="62" rx="5.5" ry="8"/><ellipse cx="96" cy="61" rx="5.5" ry="8"/><g fill="white"><circle cx="64" cy="59" r="2"/><circle cx="98" cy="58" r="2"/></g></g>
+            <path d="M70 80Q76 85 82 79M44 100l-3 9 11 2-3 9 16 11 15-11-2-9 10-3-3-9" fill="none" stroke-width="3"/>
+          </g>
+          <circle cx="64" cy="64" r="60" fill="none" stroke="#172549" stroke-width="4"/>
+        </svg>
+        <div class="eg-name">Woman <span>c1</span></div>
+        <div class="eg-affect">Neutral</div>
+      </div>
+      <div class="eg-edge">
+        <svg viewBox="0 0 200 78" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <g class="eg-right" stroke="#bf5543"><path d="M12 29Q99 -5 187 29M176 10l11 19-22 7"/></g>
+          <g class="eg-left" stroke="#225a9c"><path d="M188 49Q99 83 13 49M24 68 13 49l22-7"/></g>
+        </svg>
+        <span>Attention</span>
+      </div>
+      <div class="eg-actor eg-man">
+        <svg class="eg-portrait" viewBox="0 0 128 128">
+          <defs><clipPath id="eg-crop-b"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+          <g clip-path="url(#eg-crop-b)" stroke="#172549" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+            <circle cx="64" cy="64" r="60" fill="#b7e6ff" stroke="none"/>
+            <path fill="#fffefa" d="M22 135Q21 92 61 92Q105 92 105 135Z"/>
+            <path fill="#263455" d="M47 96L53 130 75 130 79 94Z"/>
+            <path fill="#efb68d" d="M53 86v11q10 10 21-1v-9"/>
+            <path fill="#ffdab4" d="M94 53Q110 46 107 63Q106 73 94 73C83 106 23 101 23 63Q23 25 55 24Q92 22 94 53Z"/>
+            <path fill="#35446a" d="M22 54Q12 42 21 32L14 25Q26 22 34 23Q42 10 66 19Q79 11 88 19L86 24Q105 24 98 54L91 57Q81 50 81 39Q58 52 46 42L53 36Q41 44 26 42Z"/>
+            <path fill="none" stroke="#687da0" stroke-width="5" d="M39 30Q45 24 55 25"/>
+            <g stroke="none"><ellipse cx="32" cy="76" rx="7" ry="4" fill="#ff9b92"/><ellipse cx="79" cy="76" rx="7" ry="4" fill="#ff9b92"/>
+              <g fill="#fffefa"><ellipse cx="40" cy="61" rx="9" ry="11"/><ellipse cx="72" cy="61" rx="9" ry="11"/></g>
+              <g fill="#172549"><ellipse cx="37" cy="62" rx="6" ry="9"/><ellipse cx="69" cy="62" rx="6" ry="9"/></g>
+              <g fill="white"><circle cx="35" cy="59" r="2.5"/><circle cx="67" cy="59" r="2.5"/></g>
+            </g>
+            <path d="M42 100l-5 10 10 3-4 8M85 100l5 10-10 3 4 8" fill="none" stroke-width="3"/>
+            <path class="eg-mouth-open" d="M47 78Q55 80 63 77Q61 89 54 88Q48 88 47 78Z" fill="#ff7177" stroke-width="3"/>
+            <path class="eg-mouth-closed" d="M47 79Q55 84 63 79" fill="none" stroke-width="3"/>
+          </g>
+          <circle cx="64" cy="64" r="60" fill="none" stroke="#172549" stroke-width="4"/>
+        </svg>
+        <span class="eg-speaking"><svg class="ico"><use href="#wave"/></svg></span>
+        <div class="eg-name">Man <span>c2</span></div>
+        <div class="eg-affect">Neutral</div>
+      </div>
+      <svg class="eg-water eg-water-end" viewBox="0 0 110 150"><use href="#eg-bubbles"/></svg>
+    </div>
+    <p class="eg-reading" role="status" aria-atomic="true">They look at each other while the man speaks.</p>
+    <div class="eg-controls">
+      <button class="eg-play" type="button" aria-label="Play all five intervals"><svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
+      <div class="eg-bins" role="group" aria-label="Select an interval in seconds">
+        <button type="button" aria-pressed="false"><span>1</span><small>0.0–0.8</small></button>
+        <button type="button" aria-pressed="false"><span>2</span><small>0.8–1.6</small></button>
+        <button type="button" aria-pressed="true"><span>3</span><small>1.6–2.4</small></button>
+        <button type="button" aria-pressed="false"><span>4</span><small>2.4–3.2</small></button>
+        <button type="button" aria-pressed="false"><span>5</span><small>3.2–4.0</small></button>
+      </div>
+    </div>
+  </div>
+  <p class="eg-source">Illustration based on the <a href="https://huggingface.co/datasets/LYNION28/SECI/blob/b894d87b78f6acc8ff190a87c8218076706c6d25/graphs/original.jsonl">machine-generated event graph<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a> for CineBrain clip 005101. “Neutral” is the annotated expression of each visible person.</p>
+  <div class="method">
+    <h3>From brain activity to event graphs</h3>
+    <p class="lead">NeuroSECI combines a viewer’s EEG and fMRI signals to predict who appears, who speaks, and how each person’s expression changes. It scores each direction separately, so a look from one person to another is distinct from a look back.</p>
+    <details class="abstract pipeline"><summary>View the method diagram</summary>
+      <figure>
+        <div class="diagram-scroll" tabindex="0" role="region" aria-label="Scrollable method diagram"><img width="2200" height="1153" loading="lazy" src="assets/method.webp" alt="A shared reference graph supervises a viewer-specific neural decoder. One generation experiment uses the graph prediction and clip embedding. A second uses retrieved visual inputs with a fixed generator."></div>
+        <figcaption class="note">Figure 2 · The top row shows how the video and its audio yield a reference graph. The middle row shows how NeuroSECI predicts that graph. The last row separates graph-conditioned generation from spatial reconstruction.</figcaption>
+      </figure>
+    </details>
+  </div>
+</section>
+
+<section class="section-tint" id="reconstruction">
+  <div class="wrap block">
+    <div class="eyebrow">Reconstruction</div>
+    <h2>Where does a glance get lost?</h2>
+    <p class="lead">In the spatial reconstruction experiment, we use brain activity to select a training clip. A fixed CogVideoX-2B model uses that clip to reconstruct the scene. Follow the same two people from the viewed clip to the final frame.</p>
+    <div class="case-controls">
+      <div class="switch" id="case-switch" role="group" aria-label="Reconstruction examples">
+        <button aria-pressed="true">Reversed gaze</button>
+        <button aria-pressed="false">Unclear target</button>
+        <button aria-pressed="false">Missing actor</button>
+      </div>
+      <span id="case-key">Clip 005257 · 0.8–1.6 s</span>
+    </div>
+    <div id="gallery" aria-live="polite" aria-atomic="true">
+      <div class="triptych">
+        <figure>
+          <figcaption>Viewed clip</figcaption>
+          <img src="assets/examples/005257-viewed-marked.webp" loading="lazy" width="549" height="366" alt="Viewed clip 005257. The actor on the left looks at the actor on the right.">
+          <span>Left → Right</span>
+        </figure>
+        <figure>
+          <figcaption>Brain-selected clip</figcaption>
+          <img src="assets/examples/005257-retrieved-marked.webp" loading="lazy" width="549" height="366" alt="Retrieved clip 001515. The gaze reverses.">
+          <span>Right → Left</span>
+        </figure>
+        <figure>
+          <figcaption>Reconstruction</figcaption>
+          <img src="assets/examples/005257-matched-marked.webp" loading="lazy" width="549" height="366" alt="The reconstruction retains the reversed gaze.">
+          <span>Right → Left</span>
+        </figure>
+      </div>
+      <p id="case-summary">The same two people appear in all three frames. The direction of the look reverses during retrieval and stays reversed in the reconstruction.</p>
+    </div>
+    <p class="note">Supplementary Fig. S3<span id="panel">b</span> · Each image is the middle of three frames scored in two masked, model-assisted assessments. L and R track the people by their positions in the viewed clip.</p>
+  </div>
+</section>
+<section class="wrap block" id="results">
+  <div class="eyebrow">Results</div>
+  <h2>What survived reconstruction?</h2>
+  <div class="findings">
+    <div>
+      <p>Two blinded readers checked whether each reconstruction showed <strong>both original actors and the specified gaze direction</strong>. They agreed on 9 of 21 outputs with visually selected inputs and on 0 of 21 with brain-selected inputs.</p>
+      <p>We used the same generator and held the sampling seed fixed for each target. Even when both readers confirmed the look in the source and the visual input, it survived in only 8 of 11 outputs.</p>
+      <a class="inline" href="https://huggingface.co/datasets/LYNION28/SECI/blob/main/human/blind/README.md">Human evaluation protocol <svg class="ico"><use href="#arrow"/></svg></a>
+    </div>
+    <figure class="dots-chart">
+      <figcaption>Gaze confirmed by both readers</figcaption>
+      <div class="dots-line">Brain-selected inputs <b>0 <small>/ 21</small></b></div>
+      <div class="dots" id="brain" aria-hidden="true"></div>
+      <div class="dots-line">Visually selected inputs <b>9 <small>/ 21</small></b></div>
+      <div class="dots" id="visual" aria-hidden="true"></div>
+      <p class="note">Each column represents one target. A filled dot marks joint confirmation.</p>
+    </figure>
+  </div>
+  <div class="comparison">
+    <h3>Decoding actors and interactions</h3>
+    <p class="lead">All five decoders using both EEG and fMRI beat the training prior on actor-presence timing. None beat it on directed-relation macro F1. Switch inputs to compare the relation scores.</p>
+    <div class="table-top">
+      <div class="switch" id="modality" role="group" aria-label="Input modalities for directed relation macro F1">
+        <button aria-pressed="true">EEG + fMRI</button><button aria-pressed="false">EEG</button><button aria-pressed="false">fMRI</button>
+      </div>
+      <a class="inline" href="https://huggingface.co/datasets/LYNION28/SECI/tree/main/benchmarks/decoder-comparison">Per-seed results <svg class="ico"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="table-frame">
+      <table>
+        <caption class="sr" id="table-title">Controlled decoder comparison with EEG and fMRI</caption>
+        <thead><tr><th scope="col">Decoder</th><th scope="col">Relation<br>macro F1</th><th scope="col" class="joint">Relation<br>micro F1</th><th scope="col" class="joint">Affect<br>macro F1</th><th scope="col" class="joint">Actor<br>time IoU</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Training prior</th><td>0.0897</td><td class="joint">0.3583</td><td class="joint">0.0949</td><td class="joint">0.5674</td></tr>
+          <tr><th scope="row">Logistic regression</th><td>0.0845</td><td class="joint">0.3358</td><td class="joint">0.0987</td><td class="joint">0.6527</td></tr>
+          <tr><th scope="row">MLP</th><td>0.0880</td><td class="joint">0.3592</td><td class="joint">0.0963</td><td class="joint">0.6594</td></tr>
+          <tr><th scope="row">TCN</th><td>0.0858</td><td class="joint">0.3652</td><td class="joint">0.0982</td><td class="joint">0.6072</td></tr>
+          <tr><th scope="row">Transformer</th><td>0.0892</td><td class="joint">0.3674</td><td class="joint">0.0953</td><td class="joint">0.6211</td></tr>
+          <tr><th scope="row">NeuroSECI refit</th><td>0.0889</td><td class="joint">0.3177</td><td class="joint">0.0938</td><td class="joint">0.5907</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" id="score-note" aria-live="polite">EEG + fMRI · Means over three training seeds on 1,620 held-out paired recordings from 810 clips. The refit uses the same training protocol as the other four decoders.</p>
+  </div>
+</section>
+<section class="resources band" id="citation">
+  <div class="wrap block">
+    <div class="resources-grid">
+      <div>
+        <div class="eyebrow">Resources</div>
+        <h2>Work with SECI</h2>
+        <p>Start with the released scores or train NeuroSECI on paired recordings. For raw stimuli and neural data, use the official CineBrain release and cite both projects.</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/LynionAI/SECI#replay-the-benchmark">Benchmark code <svg class="ico"><use href="#arrow"/></svg></a>
+        <a href="https://huggingface.co/datasets/LYNION28/SECI">SECI graphs and annotations <svg class="ico"><use href="#arrow"/></svg></a>
+        <a href="https://huggingface.co/datasets/LYNION28/SECI/blob/main/resources/README.md">Supplementary resource index <svg class="ico"><use href="#arrow"/></svg></a>
+        <a href="https://huggingface.co/datasets/Fudan-fMRI/CineBrain">CineBrain stimuli and recordings <svg class="ico"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="cite">
+      <div><h3>Citation</h3><button id="copy-btn" class="btn"><svg class="ico"><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+      <pre><code id="bib">@misc{huang2026seci,
+  title = {{SECI}: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction},
+  author = {Huang, Shuai and Jing, Haodong and Zhang, Jiaqi and Xiao, Zhehao and Li, Wenbo and Zheng, Shuhui and
+            Qin, Chendong and Zheng, Yongwei and Zhang, Hengyu and Ma, Yongqiang and Shan, Hongming and
+            Chen, Badong and Zhang, Junping},
+  year = {2026},
+  url = {https://github.com/LynionAI/SECI}
+}</code></pre>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">
+  <a class="brand" href="#top"><img src="assets/seci.webp" width="48" height="44" alt="">SECI</a>
+  <span><a href="mailto:shuang26@m.fudan.edu.cn">Contact</a> · <a href="https://github.com/LynionAI/SECI">GitHub</a> · <a href="assets/credits.txt">Credits</a></span>
+  <a class="inline" href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>

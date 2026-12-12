@@ -1,0 +1,11 @@
+SECI project page · LynionAI
+
+The SECI authors supplied the paper and companion figures. The three sets of frames come from Supplementary Fig. S3b, c and f. L and R denote the source identities. Rights to third-party audiovisual material remain with their respective holders. Original clips and neural recordings are available from CineBrain.
+https://huggingface.co/datasets/Fudan-fMRI/CineBrain
+
+The interactive timeline is a simplified visualization of the machine annotation for validation clip 005101 (graphs/original.jsonl, line 5102). The human comparison displays confirmations from human/blind/gaze-items.jsonl. The controlled refit results derive from benchmarks/decoder-comparison. These SECI data are distributed under Apache 2.0 (SECI-data-LICENSE.txt).
+https://huggingface.co/datasets/LYNION28/SECI/tree/b894d87b78f6acc8ff190a87c8218076706c6d25
+
+The mascot illustrations were made for this page using OpenAI image generation. They are illustrative and depict no experimental stimuli.
+Nunito and Baloo 2 are bundled under the SIL Open Font License. See the license files in fonts/.
+GitHub and its logomark belong to GitHub, Inc.
