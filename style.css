@@ -25,7 +25,7 @@ strong{font-weight:850}
 .mast-inner{height:72px}
 .brand{font:800 30px/1 Baloo,sans-serif;letter-spacing:-1px;gap:7px}
 .brand img{margin-bottom:-1px}
-nav{gap:clamp(18px,2.5vw,36px);font-size:15.5px;font-weight:770}
+nav{gap:clamp(18px,2.15vw,32px);font-size:15.5px;font-weight:770}
 nav a{position:relative}
 nav a:after{content:"";position:absolute;top:100%;left:0;right:0;height:4px;border-radius:100%;background:#ffb182;transform:scaleX(0);transition:transform .2s}
 nav a.active:after,nav a:hover:after{transform:scaleX(1)}
@@ -53,15 +53,24 @@ nav a.active:after,nav a:hover:after{transform:scaleX(1)}
 .soon{color:#626c80;border:1.5px solid #d0d4db;background:#ffffffad;padding:0 16px;gap:7px}
 .soon small{font-size:12px;font-weight:800;background:#edeff4;color:#58637a;padding:4px 7px;border-radius:8px}
 .credits{padding:32px 0 36px;border-top:1.5px dashed #ccd4df;text-align:center}
-.authors,.institutions{display:flex;justify-content:center;flex-wrap:wrap}
-.authors{max-width:1030px;margin:auto;gap:1px 21px;font-size:18px;line-height:1.65;font-weight:765}
+.authors{display:flex;justify-content:center;flex-wrap:wrap;align-items:baseline}
+.authors{max-width:1050px;margin:auto;gap:2px 21px;font-size:17.5px;line-height:1.65;font-weight:680;color:#45516b}
 .authors>*{white-space:nowrap}
-.authors a:hover{text-decoration:underline;text-underline-offset:5px}
+.authors a{color:#185ba2;font-size:1.075em;font-weight:810;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#a4c5e4;text-underline-offset:4px}
+.authors a:hover{color:#103e78;text-decoration-color:currentColor}
+.authors span sup{color:inherit}
 sup{position:relative;vertical-align:baseline;font-size:.64em;top:-.6em;color:#3069a7;line-height:0;margin-left:2px;font-weight:820}
 .institutions,.correspond{color:var(--muted)}
-.institutions{margin:14px auto 0;gap:2px 19px;font-size:15px;font-weight:655}
+.institutions{display:grid;align-items:start;grid-template-columns:.9fr 1.1fr 1fr 1.23fr 1.02fr;gap:16px;max-width:1100px;margin:28px auto 0;font-size:14.5px;font-weight:690;line-height:1.35}
+.affiliation{display:grid;justify-items:center;gap:9px;min-width:0}
+.logo-box{display:flex;align-items:center;justify-content:center;width:100%;height:54px;min-width:0}
+.logo-box img{height:48px;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.sjtu img{height:65px}
+.lynion img{height:64px}
+.affiliation:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
+.affiliation sup{font-size:.73em;top:-.48em}
 .institutions sup,.correspond sup{margin-right:2px}
-.correspond{margin-top:5px;font-size:14px}
+.correspond{margin-top:15px;font-size:14px}
 .band{background:var(--pale)}
 .summary{padding:62px 0 54px}
 .narrow{max-width:815px;text-align:center}
@@ -112,7 +121,7 @@ h3{font-size:clamp(30px,3.1vw,40px);margin-bottom:15px}
 .dots span{aspect-ratio:1;border:1.6px solid #819ab5;border-radius:100%;background:white}
 .dots .hit{background:#2275b8;border-color:#155c98}
 .dots-chart .note{margin-top:18px;font-size:14px}
-.comparison,.cite{margin-top:60px;padding-top:48px;border-top:1px solid var(--line)}
+.comparison,.thanks,.cite{margin-top:60px;padding-top:48px;border-top:1px solid var(--line)}
 .table-frame{border-radius:18px;border:1px solid var(--line);overflow:auto}
 table{width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
 th,td{padding:12px 15px;line-height:1.32}
@@ -127,7 +136,12 @@ tbody tr:hover{background:#f3f8ff}
 .resources-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
 .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:785;border-bottom:1px solid #c4d7e6;padding:13px 0}
 .links .ico{width:16px}
-.cite{border-color:#c4d7e6}
+.thanks,.cite{border-color:#c4d7e6}
+.thanks>div{max-width:990px}
+.thanks a{color:#165a9f;font-weight:780;text-decoration:underline;text-decoration-color:#a4c5e4;text-underline-offset:3px}
+.thanks a:hover{text-decoration-color:currentColor;color:#103e78}
+.thanks p+p{margin-top:12px}
+.thanks+.cite{margin-top:44px}
 .cite h3{margin:0}
 .cite .btn{font-size:15px;padding:0 17px;min-height:40px;background:white;border-width:1.5px}
 pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:24px 30px;margin-top:17px;border-radius:18px}
@@ -135,11 +149,14 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
 .foot span{color:var(--muted);word-spacing:5px}
 @media(max-width:1050px){
   .wrap{width:calc(100% - 68px)}
-  nav{font-size:15px;gap:19px}
+  nav{font-size:14.5px;gap:16px}
   .title{font-size:clamp(25px,3vw,32px)}
   .actions{gap:10px}.btn{padding-inline:16px}.soon{padding-inline:12px}
   .findings{gap:3%}.dots-chart{padding:24px}
-  .authors{font-size:17px;gap:2px 16px}
+  .authors{font-size:16.5px;gap:2px 16px}
+  .institutions{font-size:13px;gap:10px}
+  .logo-box{height:44px}.logo-box img{height:39px}
+  .sjtu img,.lynion img{height:53px}
 }
 @media(max-width:890px){
   .mast-inner{height:64px}.org{font-size:15px;margin-left:auto;margin-right:24px}
@@ -171,8 +188,13 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .title{font-size:clamp(22px,5.9vw,30px);line-height:1.22;letter-spacing:-.025em;max-width:500px}
   .actions .btn{min-height:43px}
   .credits{padding:26px 0 28px}.authors{font-size:15.5px;gap:3px 13px;line-height:1.55}
-  .institutions{font-size:13.5px;margin-top:12px;gap:2px 10px}
+  .institutions{font-size:13px;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px 12px;max-width:430px}
+  .affiliation{gap:5px;width:100%}
+  .affiliation:last-child{grid-column:1/-1;width:48%;justify-self:center}
+  .logo-box{height:44px}.logo-box img{height:38px}
+  .sjtu img,.lynion img{height:52px}
   .correspond{font-size:13px}
+  .thanks h3{font-size:clamp(26px,7vw,33px)}
   .summary{padding-block:44px}.narrow>p,.lead{font-size:17px}
   .stats{margin-top:32px}.stats dd{font-size:34px}.stats dt{font-size:14px}
   .block{padding-block:52px}.eyebrow{font-size:12px}h2{font-size:35px;text-wrap:balance}
@@ -183,7 +205,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   #case-key{font-size:14px}
   #case-summary{font-size:17px}.note,#score-note{font-size:14px}
   .dots-chart{padding:20px}.dots{gap:3px}.dots-line{font-size:15px}
-  .comparison,.cite{margin-top:40px;padding-top:34px}
+  .comparison,.thanks,.cite{margin-top:40px;padding-top:34px}
   table{font-size:14px}th,td{padding:12px 6px}th:first-child{padding-left:10px}
   .table-frame{border-radius:12px}
   .links a{font-size:16px}
@@ -286,8 +308,6 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
 @media(prefers-reduced-motion:reduce) {
   .eg-portrait, .eg-panel button { transition:none; }
 }
-.authors a{color:#254c81;text-decoration:underline;text-decoration-color:#bdd0e6;text-underline-offset:4px;text-decoration-thickness:1px}
-.authors a:hover{color:#11558d;text-decoration-color:currentColor}
 .method{margin-top:48px}
 .pipeline{margin-top:14px}
 .pipeline figure{margin:20px auto 0}
