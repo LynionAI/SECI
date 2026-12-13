@@ -11,7 +11,7 @@ Nunito and Baloo 2 are bundled under the SIL Open Font License. See the license 
 GitHub and its logomark belong to GitHub, Inc.
 
 Affiliation marks
-The institutions own their respective marks. The Lynion team provided the Lynion Intelligence logo. The affiliation names follow the manuscript.
+The institutions own their respective marks. The Lynion team provided the Lynion Intelligence logo.
 Fudan University — https://www.fudan.edu.cn/fdbsxz/list.htm
 Xi’an Jiaotong University — https://vi.xjtu.edu.cn/ksxz/ksxz2.htm
 Jiangsu University — https://www.ujs.edu.cn/xxgk/xxbs.htm
