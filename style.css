@@ -69,7 +69,10 @@ sup{position:relative;vertical-align:baseline;font-size:.64em;top:-.6em;color:#3
 .lynion img{height:64px}
 .affiliation sup{font-size:.73em;top:-.48em}
 .institutions sup,.correspond sup{margin-right:2px}
-.correspond{margin-top:15px;font-size:14px}
+.authors .leader-mark{margin-left:1px;font-size:1.14em;font-weight:850;color:#185ba2}
+.correspond{margin-top:15px;font-size:14px;display:flex;justify-content:center;gap:4px 20px;flex-wrap:wrap}
+.correspond span{white-space:nowrap}
+.correspond sup{font-size:.86em;top:-.23em}
 .band{background:var(--pale)}
 .summary{padding:62px 0 54px}
 .narrow{max-width:815px;text-align:center}
