@@ -61,12 +61,13 @@ nav a.active:after,nav a:hover:after{transform:scaleX(1)}
 .authors span sup{color:inherit}
 sup{position:relative;vertical-align:baseline;font-size:.64em;top:-.6em;color:#3069a7;line-height:0;margin-left:2px;font-weight:820}
 .institutions,.correspond{color:var(--muted)}
-.institutions{display:grid;align-items:start;grid-template-columns:.9fr 1.1fr 1fr 1.23fr 1.02fr;gap:16px;max-width:1100px;margin:28px auto 0;font-size:14.5px;font-weight:690;line-height:1.35}
-.affiliation{display:grid;justify-items:center;gap:9px;min-width:0}
+.institutions{display:grid;align-items:start;grid-template-columns:.86fr 1.16fr .94fr 1.39fr 1.11fr 1fr;gap:13px;max-width:1120px;margin:28px auto 0;font-size:clamp(12.7px,1.16vw,14px);font-weight:690;line-height:1.35}
+.affiliation{display:grid;justify-items:center;gap:9px;min-width:0;text-wrap:balance}
 .logo-box{display:flex;align-items:center;justify-content:center;width:100%;height:54px;min-width:0}
-.logo-box img{height:48px;width:100%;object-fit:contain;mix-blend-mode:multiply}
-.sjtu img{height:65px}
-.lynion img{height:64px}
+.logo-box img{height:42px;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.sjtu img{height:58px}
+.szu img{height:66px}
+.lynion img{height:56px}
 .affiliation sup{font-size:.73em;top:-.48em}
 .institutions sup,.correspond sup{margin-right:2px}
 .authors .leader-mark{margin-left:1px;font-size:1.14em;font-weight:850;color:#185ba2}
@@ -156,9 +157,10 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .actions{gap:10px}.btn{padding-inline:16px}.soon{padding-inline:12px}
   .findings{gap:3%}.dots-chart{padding:24px}
   .authors{font-size:16.5px;--author-space:6px}
-  .institutions{font-size:13px;gap:10px}
+  .institutions{grid-template-columns:repeat(3,minmax(0,1fr));font-size:13px;gap:22px 14px;max-width:760px}
   .logo-box{height:44px}.logo-box img{height:39px}
   .sjtu img,.lynion img{height:53px}
+  .szu img{height:60px}
 }
 @media(max-width:890px){
   .mast-inner{height:64px}.org{font-size:15px;margin-left:auto;margin-right:24px}
@@ -190,11 +192,11 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .title{font-size:clamp(22px,5.9vw,30px);line-height:1.22;letter-spacing:-.025em;max-width:500px}
   .actions .btn{min-height:43px}
   .credits{padding:26px 0 28px}.authors{font-size:15.5px;--author-space:4px;line-height:1.55}
-  .institutions{font-size:13px;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px 12px;max-width:430px}
+  .institutions{margin-top:24px;gap:22px 10px}
   .affiliation{gap:5px;width:100%}
-  .affiliation:last-child{grid-column:1/-1;width:48%;justify-self:center}
   .logo-box{height:44px}.logo-box img{height:38px}
   .sjtu img,.lynion img{height:52px}
+  .szu img{height:58px}
   .correspond{font-size:13px}
   .thanks h3{font-size:clamp(26px,7vw,33px)}
   .summary{padding-block:44px}.narrow>p,.lead{font-size:17px}
@@ -226,6 +228,9 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   th,td{padding:12px 1px}th:first-child{padding-left:7px}
   .dots-chart{padding:18px 15px}.dots-chart figcaption{font-size:17px}
   .dots-line{font-size:14px}.dots-line b{font-size:24px}
+}
+@media(max-width:660px){
+  .institutions{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;max-width:430px}
 }
 @media(max-width:380px){
   .wrap{width:calc(100% - 32px)}
