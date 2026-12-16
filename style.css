@@ -49,6 +49,9 @@ nav a.active:after,nav a:hover:after{transform:scaleX(1)}
 .code{background:var(--sky)}
 .data{background:#ffb386}
 .arxiv{background:#ffda78}
+.actions .brand-mark{flex:none;object-fit:contain;height:auto}
+.hf-mark{width:1.65em}
+.arxiv-mark{width:1.5em;aspect-ratio:1;padding:.16em;background:white;border-radius:50%}
 .btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--ink);color:var(--ink)}
 .btn:active{transform:translateY(2px);box-shadow:none}
 .credits{padding:32px 0 36px;border-top:1.5px dashed #ccd4df;text-align:center}

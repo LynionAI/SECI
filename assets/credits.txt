@@ -9,6 +9,10 @@ https://huggingface.co/datasets/LYNION28/SECI/tree/b894d87b78f6acc8ff190a87c8218
 The mascot illustrations were made for this page using OpenAI image generation. They are illustrative and depict no experimental stimuli.
 Nunito and Baloo 2 are bundled under the SIL Open Font License. See the license files in fonts/.
 GitHub and its logomark belong to GitHub, Inc.
+The Hugging Face logo links to the SECI dataset hosted on Hugging Face.
+https://huggingface.co/brand
+The arXiv small logomark identifies the source of the SECI preprint and citation, arXiv:2612.23690.
+https://info.arxiv.org/brand/logos.html
 
 Affiliation marks
 The institutions own their respective marks. The project team provided the Shenzhen University and Lynion Intelligence logos.
