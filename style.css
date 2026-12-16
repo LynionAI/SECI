@@ -45,13 +45,12 @@ nav a.active:after,nav a:hover:after{transform:scaleX(1)}
 .actions{margin-top:32px;gap:14px;flex-wrap:wrap}
 .btn,.switch button{display:inline-flex;justify-content:center;align-items:center;gap:9px;border-radius:40px;line-height:1.1;font-weight:825;transition:transform .16s,box-shadow .16s,background-color .16s,color .16s}
 .btn{border:2px solid var(--ink);padding:0 22px;min-height:47px;font-size:16px}
-.code,.data{box-shadow:0 3px 0 var(--ink)}
+.actions .btn{box-shadow:0 3px 0 var(--ink)}
 .code{background:var(--sky)}
 .data{background:#ffb386}
-.btn:not(.soon):hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--ink);color:var(--ink)}
-.btn:not(.soon):active{transform:translateY(2px);box-shadow:none}
-.soon{color:#626c80;border:1.5px solid #d0d4db;background:#ffffffad;padding:0 16px;gap:7px}
-.soon small{font-size:12px;font-weight:800;background:#edeff4;color:#58637a;padding:4px 7px;border-radius:8px}
+.arxiv{background:#ffda78}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--ink);color:var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:none}
 .credits{padding:32px 0 36px;border-top:1.5px dashed #ccd4df;text-align:center}
 .authors{--author-space:8px;max-width:1000px;margin:auto;text-wrap:balance;font-size:17.5px;line-height:1.65;font-weight:680;color:#45516b}
 .authors :is(a,span){display:inline-block;white-space:nowrap;margin:1px var(--author-space)}
@@ -154,7 +153,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   .wrap{width:calc(100% - 68px)}
   nav{font-size:14.5px;gap:16px}
   .title{font-size:clamp(25px,3vw,32px)}
-  .actions{gap:10px}.btn{padding-inline:16px}.soon{padding-inline:12px}
+  .actions{gap:10px}.btn{padding-inline:16px}
   .findings{gap:3%}.dots-chart{padding:24px}
   .authors{font-size:16.5px;--author-space:6px}
   .institutions{grid-template-columns:repeat(3,minmax(0,1fr));font-size:13px;gap:22px 14px;max-width:760px}
@@ -170,7 +169,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
   #menu[aria-expanded=true]+nav{display:flex}
   .wordmark{font-size:90px}.hero{grid-template-columns:54% 46%;padding-block:48px}
   .actions{margin-top:24px}.actions .btn{font-size:14px;gap:6px;min-height:43px;padding-inline:13px}
-  .actions .ico{width:17px}.soon small{font-size:11px;padding:4px}
+  .actions .ico{width:17px}
   .hero-art{width:105%;margin:0}
   .findings,.resources-grid{grid-template-columns:1fr;gap:24px}
   .dots{gap:7px;max-width:528px}
@@ -235,7 +234,7 @@ pre{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre
 @media(max-width:380px){
   .wrap{width:calc(100% - 32px)}
   .actions{gap:7px}.actions .btn{padding-inline:9px;font-size:13px;gap:5px}
-  .actions .ico{width:15px}.actions .soon .ico{display:none}
+  .actions .ico{width:15px}
   .switch button{font-size:13px}.authors{font-size:14px;--author-space:2px}
   .stats dd{font-size:29px}.stats dt{font-size:13px}
   .cite .btn{font-size:13px;padding-inline:13px}

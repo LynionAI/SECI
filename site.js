@@ -55,19 +55,8 @@
 
 (() => {
   'use strict';
-  // Supply the arXiv identifier here when the preprint becomes available.
-  const arxivId = '';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
-  if (arxivId) {
-    const url = 'https://arxiv.org/abs/' + arxivId;
-    const link = document.createElement('a');
-    link.className = 'btn';
-    link.href = url;
-    link.append($('#arxiv svg'), 'arXiv');
-    $('#arxiv').replaceWith(link);
-    $('#bib').textContent = $('#bib').textContent.replace('  url = {https://github.com/LynionAI/SECI}', '  eprint = {' + arxivId + '},\n  archivePrefix = {arXiv},\n  url = {' + url + '}');
-  }
 
   const menu = $('#menu');
   const close = () => menu.setAttribute('aria-expanded','false');
